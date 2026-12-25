@@ -1,6 +1,6 @@
 {
- "name": "詠琦工作系統",
- "short_name": "詠琦",
+ "name": "公司ERP系統",
+ "short_name": "公司ERP系統",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
