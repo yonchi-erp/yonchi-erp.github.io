@@ -1,0 +1,23 @@
+{
+ "name": "詠琦工作系統",
+ "short_name": "詠琦",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#215c43",
+ "theme_color": "#215c43",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

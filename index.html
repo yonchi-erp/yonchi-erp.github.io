@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="詠琦">
+<meta name="theme-color" content="#215c43">
+<title>詠琦工作系統</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<style>
+html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#215c43}
+iframe{border:0;width:100%;height:100vh;height:100dvh;display:block;background:#f4f4f2}
+</style>
+</head>
+<body>
+<iframe id="app" title="詠琦工作系統" allow="geolocation *; camera *; clipboard-write *; web-share *" allowfullscreen></iframe>
+<script>
+// 網址後面的參數原樣帶過去（例如 ?p=ask 是客人填的詢問單）
+document.getElementById('app').src='https://script.google.com/macros/s/AKfycbxD6RDGk17pBk4eZPfVdzQeROq3L31S-YluN4HEvk1S3m61sGLvVsg-Ln0IZ3GaxBrA/exec'+location.search;
+</script>
+</body>
+</html>
